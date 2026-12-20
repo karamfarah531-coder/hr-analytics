@@ -1,0 +1,31 @@
+employee_id,department,level,satisfaction,overtime,months_since_raise,risk_score
+E1076,Sales,Junior,2,True,30,0.8
+E0831,Sales,Junior,1,True,30,0.79
+E0433,Sales,Junior,1,True,18,0.79
+E0371,HR,Mid,1,True,24,0.76
+E0925,Engineering,Junior,1,False,30,0.75
+E1026,Sales,Mid,1,False,33,0.75
+E0596,Sales,Junior,1,False,27,0.75
+E0231,Operations,Junior,3,True,24,0.74
+E0148,Sales,Junior,2,True,16,0.73
+E0297,Customer Support,Mid,2,True,20,0.73
+E0251,Sales,Junior,1,True,28,0.73
+E1038,Engineering,Junior,1,False,25,0.73
+E0218,Customer Support,Mid,3,True,24,0.72
+E0540,Sales,Junior,3,True,20,0.72
+E1092,Engineering,Junior,1,False,22,0.71
+E0947,Sales,Mid,1,False,30,0.71
+E0900,Engineering,Junior,1,False,31,0.71
+E0557,Engineering,Junior,1,True,36,0.7
+E1109,HR,Junior,1,False,33,0.69
+E0915,Marketing,Mid,1,False,25,0.69
+E0479,Engineering,Junior,1,False,34,0.68
+E0292,Customer Support,Mid,3,True,27,0.68
+E0841,Customer Support,Mid,1,False,26,0.67
+E1144,Customer Support,Junior,2,False,31,0.67
+E0188,Customer Support,Junior,1,False,27,0.67
+E0276,Customer Support,Mid,3,True,20,0.67
+E0473,Customer Support,Junior,3,True,28,0.67
+E0155,Customer Support,Mid,3,True,18,0.66
+E0227,Customer Support,Lead,1,True,22,0.66
+E0474,Customer Support,Junior,3,True,19,0.66
